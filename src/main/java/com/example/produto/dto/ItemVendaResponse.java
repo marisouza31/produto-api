@@ -1,0 +1,21 @@
+package com.example.produto.dto;
+
+public class ItemVendaResponse {
+
+    private String produto;
+    private Integer quantidade;
+    private Double preco;
+    private Double subtotal;
+
+    public String getProduto() { return produto; }
+    public void setProduto(String produto) { this.produto = produto; }
+
+    public Integer getQuantidade() { return quantidade; }
+    public void setQuantidade(Integer quantidade) { this.quantidade = quantidade; }
+
+    public Double getPreco() { return preco; }
+    public void setPreco(Double preco) { this.preco = preco; }
+
+    public Double getSubtotal() { return subtotal; }
+    public void setSubtotal(Double subtotal) { this.subtotal = subtotal; }
+}
